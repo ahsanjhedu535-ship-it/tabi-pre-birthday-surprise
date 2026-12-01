@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7e315f">
+  <meta name="description" content="A little pre-birthday surprise made with love for Tabi.">
+  <title>For Tabi ♡ | A Little Birthday Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span>♡</span><span>✦</span><span>♡</span><span>✧</span><span>♡</span></div>
+  <header class="topbar">
+    <a class="brand" href="#home">♡ <span>For Tabi</span></a>
+    <nav>
+      <a href="#countdown">Countdown</a><a href="#letter">Letter</a><a href="#memories">Memories</a>
+      <a href="#reasons">Reasons</a><a href="#surprise">Surprise</a><a href="#cake">Cake</a>
+    </nav>
+    <button class="music-toggle" id="musicToggle" aria-label="Play birthday music">♫ <span id="musicLabel">Music off</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE SOMETHING, JUST FOR YOU</p>
+        <h1>Her birthday hasn't arrived yet,<br><em>but someone couldn't wait</em><br>to make her smile... <span>♡</span></h1>
+        <p class="hero-sub">A little pre-birthday magic for my favourite person.</p>
+        <div class="hero-name">Tabeen <span>“Tabi”</span></div>
+        <div class="hero-actions">
+          <a class="button primary" href="#countdown">Open your surprise <b>✧</b></a>
+          <button class="button ghost" id="heartButton">Send some love ♡</button>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="photo-frame hero-frame"><img src="assets/tabi-photo-1.png" alt="A photo of Tabi"><span class="frame-note">my sunshine ♡</span></div>
+        <div class="floating-note">Made with<br><b>lots of love</b> ✧</div>
+        <div class="mini-flower">✿</div>
+      </div>
+      <div class="scroll-hint">SCROLL TO UNWRAP THE MAGIC ↓</div>
+    </section>
+
+    <section class="section countdown-section" id="countdown">
+      <p class="eyebrow">THE BIG DAY IS GETTING CLOSER</p>
+      <h2>Counting down to <em>your day</em></h2>
+      <p class="section-lead">16 December 2026 — a day made brighter because you were born.</p>
+      <div class="countdown" aria-live="polite">
+        <div><strong id="days">00</strong><span>Days</span></div><div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div><div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+      <p class="tiny-note" id="countdownMessage">Every second brings us closer to celebrating you. ♡</p>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading"><p class="eyebrow">A FEW WORDS FROM THE HEART</p><h2>A letter for <em>my Tabi</em></h2></div>
+      <article class="letter-card">
+        <div class="letter-stamp">♡</div>
+        <p class="handwritten">Dear Tabi,</p>
+        <p>Some people make ordinary days feel special just by being in them. You are one of those rare people. I hope you always remember how much happiness, kindness and light you bring into the lives around you.</p>
+        <p>Before your birthday even arrives, I wanted to remind you that you deserve all the beautiful things life has to offer — endless smiles, peaceful days, big dreams coming true and countless reasons to feel loved.</p>
+        <p>Keep being your lovely, wonderful self. May this new year of your life bring you more joy than you can imagine. And whenever you need a reminder that someone is cheering for you, remember this little corner of the internet.</p>
+        <p class="handwritten signoff">With lots of love,<br>Ahsan ♡</p>
+      </article>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading"><p class="eyebrow">LITTLE MOMENTS, BIG SMILES</p><h2>Our memory <em>corner</em></h2><p class="section-lead">A few snapshots and videos to make this surprise feel a little more personal.</p></div>
+      <div class="memory-grid">
+        <button class="memory-photo" data-lightbox="assets/tabi-photo-1.png"><img src="assets/tabi-photo-1.png" alt="Tabi smiling"><span>One lovely smile ♡</span></button>
+        <button class="memory-photo tall" data-lightbox="assets/tabi-photo-2.png"><img src="assets/tabi-photo-2.png" alt="Tabi in a colourful outfit"><span>Simply beautiful ✧</span></button>
+      </div>
+      <h3 class="subheading">Little video moments <span>♡</span></h3>
+      <div class="video-grid">
+        <video controls playsinline preload="metadata" poster="assets/tabi-photo-1.png"><source src="assets/memory-video-1.mp4" type="video/mp4"></video>
+        <video controls playsinline preload="metadata" poster="assets/tabi-photo-2.png"><source src="assets/memory-video-2.mp4" type="video/mp4"></video>
+        <video controls playsinline preload="metadata" poster="assets/tabi-photo-1.png"><source src="assets/memory-video-3.mp4" type="video/mp4"></video>
+        <video controls playsinline preload="metadata" poster="assets/tabi-photo-2.png"><source src="assets/memory-video-4.mp4" type="video/mp4"></video>
+      </div>
+      <div class="slideshow-box">
+        <img id="slideshowImage" src="assets/tabi-photo-1.png" alt="Tabi photo slideshow">
+        <div><b>A tiny photo moment</b><p>Let the memories take a little spin.</p><button class="button small" id="slideshowToggle">Start slideshow ▶</button></div>
+      </div>
+    </section>
+
+    <section class="section reasons-section" id="reasons">
+      <div class="section-heading"><p class="eyebrow">JUST A FEW OF MANY</p><h2>Reasons you're <em>so special</em></h2><p class="section-lead">Tap a card to reveal a little appreciation note.</p></div>
+      <div class="reasons-grid" id="reasonsGrid"></div>
+    </section>
+
+    <section class="section gift-section" id="surprise">
+      <p class="eyebrow">A LITTLE SOMETHING WAITING FOR YOU</p><h2>There's a surprise <em>inside</em></h2>
+      <p class="section-lead">Go on, tap the gift. It has been waiting for you. 🎀</p>
+      <button class="gift-box" id="giftBox" aria-label="Open your gift"><span class="gift-lid"></span><span class="gift-bow">♡</span><span class="gift-ribbon"></span><span class="gift-body">♡</span></button>
+      <p class="gift-hint" id="giftHint">Tap to unwrap your little surprise</p>
+      <div class="reveal-message" id="giftMessage" hidden><h3>Surprise, Tabi! ♡</h3><p>You deserve to feel celebrated not only on your birthday, but on all the ordinary days too. Keep shining, keep smiling, and never forget how special you are.</p><button class="button small" id="giftConfetti">Make it sparkle ✨</button></div>
+    </section>
+
+    <section class="section balloons-section" id="balloons">
+      <p class="eyebrow">POP A BALLOON, FIND A WISH</p><h2>A sky full of <em>good wishes</em></h2>
+      <p class="section-lead">Tap any balloon to reveal a wish just for you.</p>
+      <div class="balloon-field" id="balloonField"></div>
+      <p class="balloon-wish" id="balloonWish">Your little wishes will appear here. ♡</p>
+    </section>
+
+    <section class="section secret-section" id="secret">
+      <p class="eyebrow">PSSST... A SECRET JUST FOR YOU</p><h2>Unlock a hidden <em>message</em></h2>
+      <p class="section-lead">A tiny secret door. The magic word is <b>tabi</b>.</p>
+      <div class="secret-unlock"><input id="secretInput" type="password" placeholder="Enter the magic word" aria-label="Secret word"><button class="button primary" id="unlockButton">Unlock ♡</button></div>
+      <p class="secret-result" id="secretResult" aria-live="polite"></p>
+    </section>
+
+    <section class="section cake-section" id="cake">
+      <p class="eyebrow">PRACTICE YOUR WISH BEFORE THE BIG DAY</p><h2>A cake just for <em>you</em></h2>
+      <p class="section-lead">Tap the candles to blow them out, then make a wish!</p>
+      <div class="cake-scene">
+        <div class="candles"><button class="candle lit" aria-label="Blow out candle"><i></i></button><button class="candle lit" aria-label="Blow out candle"><i></i></button><button class="candle lit" aria-label="Blow out candle"><i></i></button><button class="candle lit" aria-label="Blow out candle"><i></i></button><button class="candle lit" aria-label="Blow out candle"><i></i></button></div>
+        <div class="cake"><div class="icing"></div><div class="sprinkles">✦　·　♡　·　✦</div><div class="cake-text">Happy<br>Birthday Tabi</div></div><div class="cake-plate"></div>
+      </div>
+      <div class="cake-controls"><button class="button primary" id="blowButton">Blow out candles ♡</button><button class="button ghost" id="relightButton">Light them again</button></div>
+      <p class="cake-message" id="cakeMessage">Make a wish that makes your heart happy. ✨</p>
+    </section>
+
+    <section class="section final-section" id="final">
+      <div class="final-stars">✦　✧　♡　✧　✦</div><p class="eyebrow">ONE LAST THING...</p>
+      <h2>Happy early birthday,<br><em>my lovely Tabi!</em></h2>
+      <p>May your days be soft, your dreams be big, your heart be happy and your year be filled with beautiful surprises.</p>
+      <div class="final-signature">Always cheering for you,<br><b>Ahsan ♡</b></div>
+      <button class="button primary" id="fireworksButton">Celebrate you ✨</button>
+      <div class="final-actions"><button class="button ghost" id="shareButton">Share this surprise ↗</button><button class="button ghost" id="downloadCard">Download a birthday card ↓</button></div>
+    </section>
+  </main>
+
+  <footer>Made with care, pink sparkles and a little bit of magic — for Tabi ♡</footer>
+  <div class="lightbox" id="lightbox" hidden><button id="closeLightbox" aria-label="Close">×</button><img id="lightboxImage" alt="Expanded memory"></div>
+  <div class="toast" id="toast" role="status"></div>
+  <canvas id="confettiCanvas"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
